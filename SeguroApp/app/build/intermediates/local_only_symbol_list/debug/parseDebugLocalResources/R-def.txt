@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+id btnRecuperar
+id btnSSL
+id btnSalvar
+id inputNome
+id inputRA
+id textInfo
+layout activity_main

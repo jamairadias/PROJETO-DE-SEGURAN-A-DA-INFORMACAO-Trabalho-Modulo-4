@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.seguroapp-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.seguroapp-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\9.0-milestone-1\\com.example.seguroapp-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\9.0-milestone-1\\com.example.seguroapp-main-34:\\layout\\activity_main.xml"
+    }
+]

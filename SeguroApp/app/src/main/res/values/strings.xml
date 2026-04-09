@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SeguroApp</string>
+    <string name="hint_nome">Digite seu nome</string>
+    <string name="hint_ra">Digite seu RA</string>
+    <string name="text_info">Nome - RA</string>
+    <string name="btn_salvar">Salvar (Criptografado)</string>
+    <string name="btn_recuperar">Recuperar</string>
+    <string name="btn_ssl">Testar SSL Pinning</string>
+    <string name="msg_preencha">Preencha todos os campos!</string>
+    <string name="msg_salvo">Salvo com segurança!</string>
+    <string name="msg_ssl_bloqueado">SSL bloqueado!</string>
+    <string name="msg_conexao_segura">Conexão segura!</string>
+</resources>

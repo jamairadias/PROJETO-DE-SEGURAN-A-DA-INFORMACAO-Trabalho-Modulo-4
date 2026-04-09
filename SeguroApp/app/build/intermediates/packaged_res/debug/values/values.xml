@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <string name="app_name">SeguroApp</string>
+    <string name="btn_recuperar">Recuperar</string>
+    <string name="btn_salvar">Salvar (Criptografado)</string>
+    <string name="btn_ssl">Testar SSL Pinning</string>
+    <string name="hint_nome">Digite seu nome</string>
+    <string name="hint_ra">Digite seu RA</string>
+    <string name="msg_conexao_segura">Conexão segura!</string>
+    <string name="msg_preencha">Preencha todos os campos!</string>
+    <string name="msg_salvo">Salvo com segurança!</string>
+    <string name="msg_ssl_bloqueado">SSL bloqueado!</string>
+    <string name="text_info">Nome - RA</string>
+    <style name="Theme.SeguroApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+</resources>
